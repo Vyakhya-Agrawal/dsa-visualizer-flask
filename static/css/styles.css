@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 20px; background: #fafafa; color: #111; }
+.container { max-width: 1100px; margin: auto; }
+.controls { margin-bottom: 12px; }
+.left { float:left; width: 38%; }
+.right { float:right; width: 58%; }
+#procTable { width: 100%; border-collapse: collapse; margin-top:8px; }
+#procTable th, #procTable td { border: 1px solid #ddd; padding:6px; text-align:center; }
+#gantt { min-height: 120px; border: 1px solid #ddd; padding: 8px; position: relative; background: #fff; }
+.gantt-bar { position: absolute; height: 40px; color: white; display:flex; align-items:center; justify-content:center; border-radius:4px; padding: 4px; box-sizing: border-box; }
+#metrics { margin-top:12px; background:#fff; padding:8px; border:1px solid #eee; white-space: pre-wrap; }
+button { margin-left:6px; }
+

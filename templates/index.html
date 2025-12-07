@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>DSA Visualizer — Scheduler</h1>
+
+<div class="controls">
+  <div>
+    <label>Algorithm:
+      <select id="algo">
+        <option value="fcfs">FCFS</option>
+        <option value="rr">Round Robin</option>
+        <option value="sjf">SJF (non-preemptive)</option>
+        <option value="srtf">SRTF (preemptive)</option>
+        <option value="priority">Priority (non-preemptive)</option>
+      </select>
+    </label>
+    <label id="quantumLabel" style="display:none">Quantum:
+      <input id="quantum" type="number" value="2" min="1" />
+    </label>
+    <button id="runBtn">Run Simulation</button>
+    <button id="randomBtn">Random Sample</button>
+  </div>
+</div>
+
+<div class="left">
+  <h3>Processes</h3>
+  <div id="processForm">
+    <input id="pid" placeholder="ID e.g. P1" />
+    <input id="arrival" type="number" placeholder="arrival" value="0" />
+    <input id="burst" type="number" placeholder="burst" value="1" />
+    <input id="priority" type="number" placeholder="priority (optional)" />
+    <button id="addBtn">Add</button>
+  </div>
+  <table id="procTable">
+    <thead><tr><th>ID</th><th>Arrival</th><th>Burst</th><th>Priority</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<div class="right">
+  <h3>Gantt Chart</h3>
+  <div id="gantt"></div>
+  <div id="metrics"></div>
+</div>
+
+<script src="{{ url_for('static', filename='js/gantt.js') }}"></script>
+{% endblock %}
